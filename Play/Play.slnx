@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Console/Console.csproj" Id="0cec969c-e570-491d-87dc-d664383f141f" />
+  <Project Path="Play.core/Play.core.csproj" Id="68366457-e065-4c36-acdf-9150ecbff7e9" />
+</Solution>
